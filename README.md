@@ -2,7 +2,7 @@
 
 The project demonstrates how web technologies can be used to communicate complex ideas in a clear and engaging manner. By combining thoughtful design, organized content, and structured documentation, the website reflects real-world practices used to present emerging tech products. Overall, this project emphasizes teamwork, planning, and the effective use of digital tools to represent future-oriented technological concepts in a professional way.
 
-#EXPLORE THE PROJECT WEBSITE ONLINE:(https://meerabzahid2025.github.io/AICT-LAB/)
+#EXPLORE THE PROJECT WEBSITE ONLINE:https://qiraattahir2006.github.io/AICT/
 
 #EXPLORE PROJECT REPORT:https://docs.google.com/document/d/16eQF8MMV9m-vt_tGdnGgWes13SH2APUS/edit?usp=sharing&ouid=100002597185045450287&rtpof=true&sd=true
 
